@@ -13,5 +13,4 @@
     "pessoa": {
         "codigo": 1
         }
-      
-    }`![Salvar Lançamento](https://github.com/renatoredes/api/blob/develop/wiki/img/Salva_Novo_Lancamento.png)`
+      }
