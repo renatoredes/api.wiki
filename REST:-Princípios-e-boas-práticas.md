@@ -8,6 +8,7 @@ Muitos desenvolvedores perceberam que também poderiam utilizar o modelo REST pa
 REST na verdade pode ser considerado como um conjunto de princípios, que quando aplicados de maneira correta em uma aplicação, a beneficia com a arquitetura e padrões da própria Web.
 
 Em nossa api genérica abordaremos esses princípios de forma prática.
-Artigo: 
+fontes: 
 https://blog.caelum.com.br/rest-principios-e-boas-praticas/
+https://www.devmedia.com.br/rest-tutorial/28912
 
