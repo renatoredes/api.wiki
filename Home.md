@@ -3,7 +3,6 @@ Bem vindo a Nossa Documentação!
 <br />
 Branch do Projeto.
 1. Start_Inicial_api
-<br />
 Branch Pronta para usar siga a documentação.
 <br />
 2. develop
