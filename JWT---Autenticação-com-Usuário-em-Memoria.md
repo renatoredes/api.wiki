@@ -19,5 +19,24 @@ Execulte o comando git checkout na [branch](01-JWT-AUTHENTICATION-EXAMPLE-USER-I
 ![listar pessoa](https://github.com/renatoredes/api/blob/DOCUMENTATION/wiki/img/exemplos/jwtPostmanPassarToken.png)
 <br />
 
+### Adicionadas as dependências no pom.xml  
+> <!-- spring-security-oauth2 -->
+		<dependency>
+			<groupId>org.springframework.security.oauth</groupId>
+			<artifactId>spring-security-oauth2</artifactId>
+			<version>2.3.5.RELEASE</version>
+		</dependency>
+
+		<!-- spring-security-jwt -->
+		<dependency>
+			<groupId>org.springframework.security</groupId>
+			<artifactId>spring-security-jwt</artifactId>
+			<version>1.0.8.RELEASE</version>
+		</dependency>
+
+<br />
+Para deixar de expor os recursos publicamente foi implementada a classe: WebSecurityConfigurerAdapterCustom <br />
+Uma classe filha da classe WebSecurityConfigurerAdapter do Spring security definimos que todos podem acessar Categorias.
+<br />
 
 
