@@ -10,7 +10,7 @@ Execulte o comando git checkout na [branch](01-JWT-AUTHENTICATION-EXAMPLE-USER-I
 
 ![](https://github.com/renatoredes/api/blob/DOCUMENTATION/wiki/img/exemplos/jwtPostmanUsuarioEsenha.png)
 
-2. Exemplo: através da requisição post obtemos o Token WT e No header da resposta dessa requisição temos nosso token com o prefixo Bearer.
+2. Exemplo: através da requisição post obtemos o Token JWT e No header da resposta dessa requisição temos nosso token com o prefixo Bearer.
 
 ![Token WT](https://github.com/renatoredes/api/blob/DOCUMENTATION/wiki/img/exemplos/jwtPostmanObterToken.png)
 
