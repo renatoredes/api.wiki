@@ -3,7 +3,7 @@ WT (JSON Web Token) é um sistema de transferência de dados que pode ser enviad
 [Saber mais](https://imasters.com.br/desenvolvimento/json-web-token-conhecendo-o-jwt-na-teoria-e-na-pratica).<br />
 
 As configurações de autenticação estão dentro do pacote **config**.<br />
-Em: com.br.api.api.config<br />
+Em: com.br.api.api.config essas configurações estão na [branch](01-JWT-AUTHENTICATION-EXAMPLE-USER-IN-MEMORY) **_01-JWT-AUTHENTICATION-EXAMPLE-USER-IN-MEMORY_**<br />
 
 1. Exemplo de configuração de Usuário e senha
 
