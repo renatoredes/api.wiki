@@ -14,7 +14,7 @@ Execulte o comando git checkout na [branch](01-JWT-AUTHENTICATION-EXAMPLE-USER-I
 
 ![Token WT](https://github.com/renatoredes/api/blob/DOCUMENTATION/wiki/img/exemplos/jwtPostmanObterToken.png)
 
-3. Exemplo: Passando o tokén no Get para obter uma lista de pessoas
+3. Exemplo: Passando o tokén na requisição Get para obter uma lista de pessoas
 
 ![listar pessoa](https://github.com/renatoredes/api/blob/DOCUMENTATION/wiki/img/exemplos/jwtPostmanPassarToken.png)
 <br />
