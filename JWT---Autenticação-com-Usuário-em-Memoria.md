@@ -38,5 +38,4 @@ Execulte o comando git checkout na [branch](01-JWT-AUTHENTICATION-EXAMPLE-USER-I
 Para deixar de expor os recursos publicamente foi implementada a classe: WebSecurityConfigurerAdapterCustom <br />
 Uma classe filha da classe WebSecurityConfigurerAdapter do Spring security definimos que todos podem acessar Categorias.
 <br />
-
-
+<br />
