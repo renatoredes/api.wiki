@@ -43,6 +43,5 @@ Onde armazenar os JWTs: Temos duas opções Cookies e HTML5 Web Storage.
 <br />
 Stormpath recomenda que você armazene seu JWT em cookies para aplicativos da web, devido à segurança adicional que eles fornecem e à simplicidade de proteção contra o CSRF com estruturas de web modernas. O HTML5 Web Storage é vulnerável ao XSS, tem uma área de superfície de ataque maior e pode afetar todos os usuários do aplicativo em um ataque bem-sucedido.
 <br />
-[Click aqui para saber mais sobre cookie](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage)
 <br />
-
+[link](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage)
