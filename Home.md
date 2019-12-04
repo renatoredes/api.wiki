@@ -6,6 +6,5 @@ Branch do Projeto.
 Branch Pronta para uso siga a documentação, só precisar clonar em seu ambiente.
 2. develop<br />
 Em desenvolvimento estou implementando novas funcionalidade.
-3. master <br /> 
-Em desenvolvimento estou implementando novas funcionalidade.
+3. master <br />
 <br />
